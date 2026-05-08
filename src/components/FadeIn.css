@@ -1,0 +1,23 @@
+.fadein {
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  opacity: 0;
+}
+
+.fadein-up    { transform: translateY(36px); }
+.fadein-down  { transform: translateY(-36px); }
+.fadein-left  { transform: translateX(36px); }
+.fadein-right { transform: translateX(-36px); }
+
+.fadein-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .fadein {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
